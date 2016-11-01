@@ -1,4 +1,4 @@
 * [Hardware Concept](Hardware Concept)
 * Design Data
- * [Design data : revision 0]()
+ * [Version 0](Version 0)
 * [References](References)
