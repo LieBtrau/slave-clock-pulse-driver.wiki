@@ -5,3 +5,7 @@ Other slave clock pulse drivers:
 LiPo battery info
 * [LiPo Battery Guide](http://learn.trossenrobotics.com/arbotix/arbotix-external-hardware/11-lipo-battery-guide.html
 )
+* [Understanding RC LiPo Batteries](http://www.rchelicopterfun.com/rc-lipo-batteries.html)
+* [Lithium Polymer Etiquette: A Comprehensive Guide to Working with LiPo](http://www.instructables.com/id/Lithium-Polymer-Etiquette/?ALLSTEPS)
+* [A Guide to Understanding LiPo Batteries](http://rogershobbycenter.com/lipoguide/)
+* LiPo operating voltage 3.74 < V < 4.2, storage voltage: 3.85V
