@@ -33,13 +33,17 @@ The ATTiny-A family has been chosen.  These ICs have recently been optimized for
 * 3S 1C lipo battery pack (11.1V), 2600mAh -> 4months
 * Price < $15
 * LiPo's are not designed for low loads.  They must be discharged down to 3.85V in order to store them properly.
+* A battery protector circuit is needed to protect for under voltage (TI BQ76925PWR, ...).  Readout by I²C, so adding complexity to firmware.
+* A fuse is absolutely needed for safety reasons.
 * Sources:
  * [Turnigy 2650mAh 3S 1C Lipoly Tx Pack (Futaba/JR)](https://www.hobbyking.com/en_us/turnigy-2650mah-3s-1c-lipoly-tx-pack-futaba-jr.html)
  * [Rhino 2620mAh 3S 11.1v Low-Discharge Transmitter Lipoly Pack](https://hobbyking.com/en_us/rhino-2620mah-3s-11-1v-low-discharge-transmitter-lipoly-pack.html)
  * [ZIPPY Flightmax 2500mAh Transmitter Pack (Futaba/JR)](https://hobbyking.com/en_us/zippy-flightmax-2500mah-transmitter-pack-futaba-jr.html)
 
 ### USB Power bank
-Not suited because of the low load currents.  The power bank will go in shutdown mode.  A solution would be to draw pulses of 200mA current at regular intervals.  That's really a waste of power.
+* Not suited because of the low load currents.  The power bank will go in shutdown mode.  A solution would be to draw pulses of 200mA current at regular intervals.  That's really a waste of power.
+* Includes protection circuitry.
+* No specific charger needed.
 
 ## MCU Voltage regulator
 * The H-bridge are directly fed by the batteries.  This voltage is too high for the MCU.  It needs to be converted down to something in the range of 1.8 to 5.5V.  3.3V has been chosen as MCU power supply.  
