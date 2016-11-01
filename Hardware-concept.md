@@ -32,6 +32,7 @@ The ATTiny-A family has been chosen.  These ICs have recently been optimized for
 ### Lithium Polymer Battery Pack
 * 3S 1C lipo battery pack (11.1V), 2600mAh -> 4months
 * Price < $15
+* LiPo's are not designed for low loads.  They must be discharged down to 3.85V in order to store them properly.
 * Sources:
  * [Turnigy 2650mAh 3S 1C Lipoly Tx Pack (Futaba/JR)](https://www.hobbyking.com/en_us/turnigy-2650mah-3s-1c-lipoly-tx-pack-futaba-jr.html)
  * [Rhino 2620mAh 3S 11.1v Low-Discharge Transmitter Lipoly Pack](https://hobbyking.com/en_us/rhino-2620mah-3s-11-1v-low-discharge-transmitter-lipoly-pack.html)
