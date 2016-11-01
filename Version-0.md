@@ -1,4 +1,3 @@
-# Revision 0
 ## Altium CircuitMaker
 
 The design has first been done using CircuitMaker.  The output has been used to create the PCB.
