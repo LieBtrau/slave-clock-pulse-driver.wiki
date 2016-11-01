@@ -1,5 +1,3 @@
-# Hardware
-
 ## H-bridge
 * The clock hand for hour/minute and the one for the seconds in the MCS-973C1 have separate mechanics and circuitry.  Two H-bridges are needed.  An IC has been chosen, because it's cheaper, can switch more current and is more compact than a discrete solution.
 
@@ -45,9 +43,3 @@ Not suited because of the low load currents.  The power bank will go in shutdown
 ## MCU Voltage regulator
 * The H-bridge are directly fed by the batteries.  This voltage is too high for the MCU.  It needs to be converted down to something in the range of 1.8 to 5.5V.  3.3V has been chosen as MCU power supply.  
 * The MCU, which is the only 3.3V load, draws very little current.  An SMPS would consume too much quiescent current, so a linear regulator has been chosen.  Most ICs are only suited for lower input voltages. The ones that can handle the input voltage, have a high quiescent current.  That's the reason why a simple discrete regulator has been built.
-
-## References
-* Elektor: Pulse Clock Driver with DCF Synchronisation, Published in issue 7/2009 on page 54
-* Elektor: Clock Pulse Generator, Published in issue 7/2010 on page 16
-
-
