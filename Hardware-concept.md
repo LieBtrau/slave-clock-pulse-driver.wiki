@@ -39,6 +39,9 @@ The ATTiny-A family has been chosen.  These ICs have recently been optimized for
  * [Turnigy 2650mAh 3S 1C Lipoly Tx Pack (Futaba/JR)](https://www.hobbyking.com/en_us/turnigy-2650mah-3s-1c-lipoly-tx-pack-futaba-jr.html)
  * [Rhino 2620mAh 3S 11.1v Low-Discharge Transmitter Lipoly Pack](https://hobbyking.com/en_us/rhino-2620mah-3s-11-1v-low-discharge-transmitter-lipoly-pack.html)
  * [ZIPPY Flightmax 2500mAh Transmitter Pack (Futaba/JR)](https://hobbyking.com/en_us/zippy-flightmax-2500mah-transmitter-pack-futaba-jr.html)
+* LiPo-Protection
+ * [8254AA mountable on PCB, 50x16.5mm](https://www.aliexpress.com/item/3-series-11-1V-12V-12-6V-18650-lithium-battery-protection-board-anti-overcharge-and-over/32712150848.html?spm=2114.01020208.3.2.CxFZqM&ws_ab_test=searchweb0_0,searchweb201602_2_10091_10090_10088_10089,searchweb201603_1&btsid=6d257d9b-cde8-4c83-ab51-0a1b5300d62e)
+ * [8254AA module (cheaper), 50x16mm](https://www.aliexpress.com/item/Brand-new-3-series-12V-18650-Lithium-battery-protection-board-11-1V-12-6V-prevent-overcharge/32680940447.html?spm=2114.01020208.3.27.dHNCal&ws_ab_test=searchweb0_0,searchweb201602_2_10091_10090_10088_10089,searchweb201603_1&btsid=4e21838b-285e-42ee-9570-17e16caec3d6)
 
 ### USB Power bank
 * Not suited because of the low load currents.  The power bank will go in shutdown mode.  A solution would be to draw pulses of 200mA current at regular intervals.  That's really a waste of power.
