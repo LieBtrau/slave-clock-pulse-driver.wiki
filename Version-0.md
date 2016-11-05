@@ -1,5 +1,9 @@
-## Altium CircuitMaker
+# Issues
+* The maximum voltage of 18V is not enough to drive the hour/minute hand in all conditions.  At least 20V is needed, which is out of range for the TC4427A.
+* Because of the 20V requirement and higher than expected current consumption, the whole power supply must be revised.  Alkaline cells are no longer an option because too much of them would be needed in series.  They would last a year either.  NiMH is not an option either: low cell voltage, so a lot of them would be needed.  Circuitry needed to monitor individual cell voltages, to avoid deep discharge of cells.  Too many cells in series makes it costly to monitor all cells.
 
+# Design data
+## Altium CircuitMaker
 The design has first been done using CircuitMaker.  The output has been used to create the PCB.
 CircuitMaker doesn't work well with Linux. Sigh...
 * [Source](http://workspace.circuitmaker.com/Projects/Details/christoph-tack-2/slave-clock-pulse-driver)
