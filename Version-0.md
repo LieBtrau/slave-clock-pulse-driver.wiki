@@ -9,6 +9,7 @@ NiMH is not an option either: low cell voltage, so a lot of them would be needed
 * R4, R7 : 1.5MOhm
 * R10, R11 : 390KOhm
 * Remove C1
+* Replace integrated H-bridge by a discrete H-bridge: cheaper, low leakage current.  Leakage will be so low that it's no longer needed to power the bridge off in between the pulses.
 
 # Design data
 ## Altium CircuitMaker
