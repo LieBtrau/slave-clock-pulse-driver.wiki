@@ -23,8 +23,7 @@ The ATTiny-A family has been chosen.  These ICs have recently been optimized for
 * MCU+bridge for second hand: 0.1mA, at 18V : 1.8mW
 * Total: 10mW -> 316KJ/year = 87.7Wh/year
 
-## Power source
-* [Power Source]
+## [Power Source](Power Source)
 
 ## MCU Voltage regulator
 * The H-bridge are directly fed by the batteries.  This voltage is too high for the MCU.  It needs to be converted down to something in the range of 1.8 to 5.5V.  3.3V has been chosen as MCU power supply.  
