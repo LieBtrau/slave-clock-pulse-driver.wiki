@@ -22,7 +22,7 @@ CircuitMaker doesn't work well with Linux. Sigh...
 * [Composite Drill Drawing](https://drive.google.com/open?id=0B5_mAlpV8IjvZzFoUnFnN1lVMmc)
 
 ## Cadsoft Eagle
-Eagle has replaced CircuitMaker as PCB-design tool.  To get some experiences with it, after not having used Eagle for some years.  The CircuitMaker design has been redone using Eagle.  The PCB is a few millimeter larger on either side.  That's mainly because CircuitMaker offers a better rooting tool.  To make the rooting as clean in Eagle as in CircuitMaker would take a lot more time. 
+Eagle has replaced CircuitMaker as PCB-design tool.  To get some experiences with Eagle, after not having used it for a couple of years, the CircuitMaker design has been redone using Eagle.  The PCB is a few millimeter larger on either side.  That's mainly because CircuitMaker offers a better rooting tool.  To make the rooting as clean in Eagle as in CircuitMaker would take a lot more time. 
 * [Schematic](https://drive.google.com/open?id=0B5_mAlpV8IjveDVlTkxTdXo0UnM)
 * [Assembly Drawing](https://drive.google.com/open?id=0B5_mAlpV8IjvZDBnVzdXODJWY3c)
 * [Drill Drawing](https://drive.google.com/open?id=0B5_mAlpV8IjvRWVYZmUyM1Z2T3c)
