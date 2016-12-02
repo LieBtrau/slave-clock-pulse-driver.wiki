@@ -1,5 +1,5 @@
 ### Lithium Thionyl Chloride
-* Get them for free, normally very expensive (€10 for AA-size battery)
+* Get them for free, normally very expensive (€10 for A-size battery)
 * 3.6V / 3.6Ah: doesn't need an LDO when powering 3V3 circuits.
 * Not rechargeable
 
