@@ -7,8 +7,9 @@
  * [Version 1](BRD161001 R01)
  * [Version 2](BRD161001 R02)
 
-## Battery pack
+## Battery holder
 As power source, three 3.7V Li-SOCl2 batteries are used in series.  These batteries have an uncommon A-size.  A custom battery holder was needed.
  * [Version 0](BRD161002 R0)
 
+# [Calibration](Calibration)
 # [References](References)
