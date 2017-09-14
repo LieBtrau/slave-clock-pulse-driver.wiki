@@ -23,7 +23,7 @@ The ATTiny-A family has been chosen.  These ICs have recently been optimized for
    * MCU+bridge for second hand: 0.1mA, at 10V : 1.0mW
 * Total: 16mW -> 507KJ/year = 141Wh/year
 
-## [Power Source](Power Source)
+## [Power Source](Power-Source)
 
 ## MCU Voltage regulator
 * The battery voltage needs to be converted down to something in the range of 1.8 to 5.5V.  3.3V has been chosen as MCU power supply.  
