@@ -1,5 +1,5 @@
 ## H-bridge
-* The clock hand for hour/minute and the one for the seconds in the MCS-973C1 have separate mechanics and circuitry.  Two H-bridges are needed.  The impedance of the coils is 2Kohm, so no more than about 15mA will flow during conduction.  Switching only happens every 500ms, which is slow.  All this allows for using a low performance but cheap discrete H-bridge.
+The clock hand for hour/minute and the one for the seconds in the MCS-973C1 have separate mechanics and circuitry.  Two H-bridges are needed.  The impedance of the coils is 2Kohm, so no more than about 15mA will flow during conduction.  Switching only happens every 500ms, which is slow.  All this allows for using a low performance but cheap discrete H-bridge.
 
 ## MCU
 The ATTiny-A family has been chosen.  These ICs have recently been optimized for low power.  The device used can be clocked by a quartz crystal and has enough IO for the control of two H-bridges.  A 6-pin programming interface has been added for ease of firmware development.  Three different MCUs can be used: ATTINY24A, ATTINY44A and ATTINY84A.
