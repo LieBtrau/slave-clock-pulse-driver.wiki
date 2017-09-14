@@ -1,6 +1,6 @@
-# [Clock characteristics](Clock characteristics)
+# [Clock characteristics](Clock-characteristics)
 # [Requirements](Requirements)
-# [Hardware Concept](Hardware Concept)
+# [Hardware Concept](Hardware-Concept)
 # Design Data
 ## Pulse driver
  * [Version 0](BRD161001 R00)
